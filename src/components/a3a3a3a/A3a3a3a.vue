@@ -98,6 +98,12 @@
             <span>Deezer</span>
           </a>
         </li>
+        <li>
+          <a href="https://tallinnfilm.bandcamp.com/album/a3a3a3a" target="_blank" rel="noopener noreferrer">
+            <img :src="bandcampIcon" alt="" />
+            <span>Bandcamp</span>
+          </a>
+        </li>
       </ul>
     </section>
 
@@ -192,6 +198,7 @@ import youtubeMusicIcon from '../../assets/img/ytmusic.svg'
 import appleMusicIcon from '../../assets/img/applemusic.svg'
 import amazonMusicIcon from '../../assets/img/amazonmusic.svg'
 import deezerIcon from '../../assets/img/deezer.svg'
+import bandcampIcon from '../../assets/img/bandcamp.svg'
 import upcBarcode from '../../assets/img/a3a3a3a/upc-barcode.png'
 import ua from '../../assets/img/a3a3a3a/ua.png'
 
