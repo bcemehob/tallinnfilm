@@ -5,8 +5,8 @@
         <img :src="logo" alt="Tallinnfilm" />
       </a>
       <!-- <a class="back-link" href="/">← Back to the site</a> -->
-      <a class="album-presentation-link" href="https://www.facebook.com/events/2379397392893359" target="_blank" >
-        <span class="album-presentation-label">11/27, BH pub: Album presentation</span>
+      <a class="album-presentation-link" href="#press">
+        <span class="album-presentation-label">A3a3a3a! in media</span>
       </a>
     </header>
 
@@ -102,6 +102,26 @@
           <a href="https://tallinnfilm.bandcamp.com/album/a3a3a3a" target="_blank" rel="noopener noreferrer">
             <img :src="bandcampIcon" alt="" />
             <span>Bandcamp</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="press" class="press" aria-labelledby="press-title">
+      <h2 id="press-title">Press &amp; Media</h2>
+      <ul class="press-links">
+        <li>
+          <a href="https://plug.ee/2026/11/a3a3a3a-gruppa-tallinnfilm-vypustila-pervyj-polnoformatnyj-albom/"
+            target="_blank" rel="noopener noreferrer">
+            <span>Plug magazine</span>
+            <span>Article about the album (in russian)</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://eestiraadio.err.ee/ru/raadio4/1610179751/baza-tallinnfilm/saatest"
+            target="_blank" rel="noopener noreferrer">
+            <span>Raadio 4</span>
+            <span>On-air interview with Tallinnfilm musicians (in russian)</span>
           </a>
         </li>
       </ul>
