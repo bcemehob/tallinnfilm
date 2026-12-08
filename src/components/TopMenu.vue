@@ -6,13 +6,13 @@
       <li class="clickable" @click="toggleHistory">past events</li>
       <li class="clickable" @click="toggleNews">news</li>
       <li class="clickable" @click="toggleLinks">links</li>
-      <li class="clickable" @click="toggleTshirts">t-shirts</li>
+      <li class="clickable" @click="toggleTshirts">merch</li>
     </ul>
     <Upcoming   v-if="upcomingShown"  @hide-subpage="hideSubpage"/>
     <News       v-if="newsShown"      @hide-subpage="hideSubpage"/>
     <Links      v-if="linksShown"     @hide-subpage="hideSubpage"/>
     <History    v-if="historyShown"   @hide-subpage="hideSubpage"/>
-    <Tshirts    v-if="tShirtsShown"   @hide-subpage="hideSubpage"/>
+    <Merch      v-if="merchShown"     @hide-subpage="hideSubpage"/>
   </div>
 </template>
 
@@ -20,13 +20,13 @@
 
 import BurgerMenuIcon from "./BurgerMenuIcon.vue";
 import Links from "./Links.vue"
-import Tshirts from "./Tshirts.vue"
+import Merch from "./Merch.vue"
 import News from "./News.vue"
 import Upcoming from "./Upcoming.vue"
 import History from "./History.vue";
 
 export default {
-  components: {History, BurgerMenuIcon, Links, Tshirts, News, Upcoming},
+  components: {History, BurgerMenuIcon, Links, Merch, News, Upcoming},
   data()  {
     return {
       listClassName: 'hidden',
@@ -34,7 +34,7 @@ export default {
       newsShown: false,
       linksShown: false,
       historyShown: false,
-      tShirtsShown: false
+      merchShown: false
     }
   },
   methods: {
@@ -62,14 +62,14 @@ export default {
       this.toggleMenu()
     },
     toggleTshirts() {
-      this.tShirtsShown = !this.tShirtsShown
+      this.merchShown = !this.merchShown  
       this.toggleMenu()
     },
     hideSubpage() {
       this.upcomingShown = false
       this.newsShown = false
       this.linksShown = false
-      this.tShirtsShown = false
+      this.merchShown = false
       this.historyShown = false
     },
   },
