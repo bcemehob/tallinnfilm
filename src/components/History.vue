@@ -4,6 +4,9 @@
     <div class="text">
       <div class="subpage-title">Past Events</div>
       <ul class="inline-list">
+        <li>Nov 27, 2026 -- <a href="https://www.facebook.com/events/2379397392893359/">A3a3a3a! (Tallinnfilm): album presentation</a> @ BH pub</li>
+        <li>Aug 7, 2026 -- <a href="https://www.facebook.com/events/894865623696783/">TALLINNFILM x DUO MARINAD</a> @ Fort bar</li>
+        <li>Jun 26, 2026 -- <a href="https://www.facebook.com/events/869492499542852/">Duo Marinad | Tallinnfilm | Der Traktors</a> @ Fort bar</li>
         <li>Dec 23, 2025 -- <a href="https://www.facebook.com/events/1389898789424924">Acoustics+</a> @ Fort bar</li>
         <li>Dec 20, 2025 -- <a href="https://www.facebook.com/events/1370279694644174">Tallinnfilm & James Watt Steam Machine</a> @ BH pub </li>
         <li>Nov 7, 2025 -- <a href="https://www.facebook.com/events/4142336279387560">Nonsence & Tallinnfilm</a> @ BH pub</li>
