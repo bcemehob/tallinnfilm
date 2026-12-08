@@ -21,12 +21,10 @@
   </div>
 </template>
 
-<script>
-export default {
-  methods: {
-    hideSubpage() {
-      this.$emit('hide-subpage')
-    },
-  },
+<script setup>
+const emit = defineEmits(['hide-subpage'])
+
+function hideSubpage() {
+  emit('hide-subpage')
 }
 </script>
