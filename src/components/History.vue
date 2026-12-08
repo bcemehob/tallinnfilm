@@ -30,13 +30,10 @@
   </div>
 </template>
 
-<script>
+<script setup>
+const emit = defineEmits(['hide-subpage'])
 
-export default {
-  methods: {
-    hideSubpage() {
-      this.$emit('hide-subpage')
-    }
-  }
+function hideSubpage() {
+  emit('hide-subpage')
 }
 </script>
